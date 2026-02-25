@@ -1,0 +1,4 @@
+opencv-python
+mediapipe
+RPLCD
+RPi.GPIO
